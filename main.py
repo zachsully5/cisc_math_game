@@ -4,6 +4,18 @@ from bakery import assert_equal
 from drafter import *
 
 
+# Spacing only: no font changes. These settings add room around the page,
+# between lines, and between headers, buttons, and inputs.
+add_website_css("body", "line-height: 1.6; padding: 20px;")
+add_website_css("h1", "margin-top: 24px; margin-bottom: 12px;")
+add_website_css("h2", "margin-top: 20px; margin-bottom: 10px;")
+add_website_css("h3", "margin-top: 16px; margin-bottom: 8px;")
+add_website_css("button", "padding: 12px 24px; margin: 10px 10px 10px 0;")
+add_website_css("input", "padding: 10px; margin: 10px 0;")
+add_website_css("select", "padding: 10px; margin: 10px 0;")
+add_website_css("textarea", "padding: 10px; margin: 10px 0;")
+add_website_css("div", "margin-top: 8px; margin-bottom: 8px; white-space: pre-line;")
+
 # These are global constants. They are settings used by the whole game.
 DIFFICULTIES = ["easy", "medium", "hard"]
 ROUND_OPTIONS = ["5", "10", "15", "20"]
